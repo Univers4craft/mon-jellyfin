@@ -1,0 +1,36 @@
+# ===== .NET / C# plugin =====
+**/bin/
+**/obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.pdb
+*.exe
+*.bak
+
+# ===== PHP / site web =====
+site-web/database/*.db
+site-web/database/*.sqlite
+site-web/database/*.sqlite3
+vendor/
+composer.lock
+.env
+.env.local
+*.log
+
+# ===== Secrets =====
+secrets.json
+*.pem
+*.key
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Node (au cas où) =====
+node_modules/

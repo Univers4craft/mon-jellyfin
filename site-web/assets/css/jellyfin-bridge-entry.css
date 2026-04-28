@@ -1,0 +1,33 @@
+/* Bridge helper visible in Jellyfin UI via Custom CSS import */
+
+.bridgeReferralEntry {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.bridgeReferralEntry .listItem {
+  background: linear-gradient(135deg, rgba(6, 33, 75, 0.94), rgba(8, 56, 110, 0.94));
+  border: 1px solid rgba(116, 192, 252, 0.28);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.28);
+}
+
+.bridgeReferralEntry .listItem:hover,
+.bridgeReferralEntry:focus-visible .listItem {
+  background: linear-gradient(135deg, rgba(8, 45, 99, 0.98), rgba(16, 84, 153, 0.98));
+}
+
+.bridgeReferralEntry .listItemBodyText {
+  color: #f2fbff;
+}
+
+.bridgeReferralEntry .listItemBodyText-secondary {
+  color: rgba(232, 246, 255, 0.8);
+  font-size: 12px;
+  line-height: 1.35;
+  margin-top: 3px;
+}
+
+.bridgeReferralEntry .listItemIcon {
+  color: #74c0fc;
+}
